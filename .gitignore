@@ -1,0 +1,31 @@
+# Compiled Java classes
+classes/
+*.class
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.project
+*.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JVM crash logs
+hs_err_pid*
+
+# JFR recordings
+*.jfr
+
+# Heap dumps
+*.hprof
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+secret.txt
